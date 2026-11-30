@@ -339,6 +339,8 @@ body::after { content: ""; position: fixed; inset: 0; z-index: 40; pointer-event
 .rail a.active { color: var(--teal-ink); }
 .rail a.active .dot { opacity: 1; box-shadow: 0 0 0 4px color-mix(in srgb, var(--teal-ink) 22%, transparent); }
 @media (max-width: 1300px) { .rail { display: none; } }
+/* Where the rail shows (wide screens), the top bar is just brand + CTA, so the two navs never compete */
+@media (min-width: 1301px) { .p-nav a:not(.nav-cta) { display: none; } }
 
 /* products I've shipped */
 .product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
