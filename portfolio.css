@@ -25,7 +25,7 @@
   color: #fff;
   padding: clamp(52px, 8vw, 92px) 0 clamp(56px, 8vw, 96px);
 }
-.hero-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 48px; align-items: center; }
+.hero-grid { display: grid; grid-template-columns: 1fr; gap: 48px; align-items: center; }
 .hero-navy .kicker { color: var(--teal); }
 .hero-navy h1 { color: #fff; font-size: clamp(2.3rem, 5.4vw, 3.7rem); max-width: 16ch; margin: 0 0 20px; }
 .hero-navy .lede { color: var(--on-navy); font-size: clamp(1.1rem, 2.2vw, 1.3rem); max-width: 46ch; margin: 0 0 30px; }
@@ -81,8 +81,6 @@
   text-transform: uppercase; color: var(--teal-600);
   margin: 44px 0 18px;
 }
-/* AI tools section title is a small kicker-styled h2 (semantic section heading) */
-.section-head h2.kicker { font-size: 0.78rem; margin: 0 0 14px; }
 .tool { padding: 22px; display: flex; flex-direction: column; gap: 10px; }
 .tool-head { display: flex; align-items: center; gap: 12px; }
 .tool-logo { width: 34px; height: 34px; object-fit: contain; border-radius: 7px; background: #fff; padding: 3px; border: 1px solid var(--rule); }
@@ -161,6 +159,7 @@
 
 /* ---------- About ---------- */
 .about-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px; align-items: start; }
+.about-photo .ph { aspect-ratio: 4 / 5; min-height: 0; }
 .about p { margin-bottom: 16px; font-size: 1.08rem; }
 
 /* ---------- Contact ---------- */
