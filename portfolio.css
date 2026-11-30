@@ -179,7 +179,7 @@
 .p-foot .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; color: var(--muted); font-size: 0.9rem; }
 
 /* ---------- How I work across tools (journeys) ---------- */
-.journeys { display: grid; gap: 20px; }
+.journeys { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
 .journey {
   background: var(--card); border: 1px solid var(--rule);
   border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);
@@ -192,15 +192,15 @@
 }
 .journey-step {
   display: flex; flex-direction: column; align-items: center; text-align: center;
-  width: 104px; gap: 7px;
+  width: 76px; gap: 5px;
 }
 .journey-arrow {
   align-self: flex-start; margin-top: 12px;
   color: var(--teal-600); font-weight: 700; font-size: 1.1rem; line-height: 1;
 }
 .journey-logo {
-  width: 44px; height: 44px; display: grid; place-items: center;
-  background: #fff; border: 1px solid var(--rule); border-radius: 10px; padding: 5px;
+  width: 36px; height: 36px; display: grid; place-items: center;
+  background: #fff; border: 1px solid var(--rule); border-radius: 9px; padding: 5px;
 }
 .journey-logo img { width: 100%; height: 100%; object-fit: contain; }
 .journey-logo.is-text {
@@ -208,7 +208,7 @@
   color: var(--navy); line-height: 1.05; padding: 4px; text-align: center;
 }
 .journey-stage { font-size: 0.66rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal-600); }
-.journey-tool { font-size: 0.82rem; font-weight: 600; color: var(--ink-strong); line-height: 1.2; }
+.journey-tool { font-size: 0.78rem; font-weight: 600; color: var(--ink-strong); line-height: 1.2; }
 .journey-note { margin: 16px 0 0; font-size: 0.9rem; color: var(--muted); max-width: 72ch; }
 
 /* Language models strip */
@@ -294,6 +294,7 @@
   .cred-grid { grid-template-columns: 1fr; gap: 28px; }
   .about-grid { grid-template-columns: 1fr; gap: 28px; }
   .proof .wrap { grid-template-columns: repeat(2, 1fr); }
+  .journeys { grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) {
   body { font-size: 17px; }
