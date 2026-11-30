@@ -6,7 +6,7 @@
   --navy: #14213d;
   --navy-700: #1d2e52;
   --teal: #2ec4b6;
-  --teal-600: #24a89b;
+  --teal-600: #0b6f62;
   --teal-tint: #d5f3f0;
   --bg: #f7f9fb;
   --bg-2: #eef2f7;
@@ -16,6 +16,11 @@
   --ink-strong: #14213d;
   --on-navy: #c9d3e3;
   --muted: #5a6478;
+
+  /* Warm accents (added 2026-11-30 redesign) */
+  --sand: #f3ece4;
+  --terracotta: #b0492f;
+  --teal-ink: #0b6f62;
 
   /* Typography */
   --font: "Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
@@ -50,6 +55,9 @@
     --ink-strong: #eef2f8;
     --on-navy: #c9d3e3;
     --muted: #8b96ad;
+    --sand: #16130e;
+    --terracotta: #e0806a;
+    --teal-ink: #35d2c3;
     color-scheme: dark;
   }
 }
@@ -68,5 +76,8 @@
   --ink-strong: #eef2f8;
   --on-navy: #c9d3e3;
   --muted: #8b96ad;
+  --sand: #16130e;
+  --terracotta: #e0806a;
+  --teal-ink: #35d2c3;
   color-scheme: dark;
 }

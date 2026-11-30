@@ -5,9 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Joanna Kmiec, Product Manager</title>
 <meta name="description" content="Product manager with almost nine years across EdTech, automotive and media. I prototype with AI to find out what works before anyone builds it.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://joannakmiec11.github.io/">
+<meta property="og:title" content="Joanna Kmiec, Product Manager">
+<meta property="og:description" content="Product manager with almost nine years across EdTech, automotive and media. I prototype with AI to find out what works before anyone builds it.">
+<meta property="og:image" content="https://joannakmiec11.github.io/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="shared/tokens.css">
 <link rel="stylesheet" href="shared/base.css">
 <link rel="stylesheet" href="portfolio.css">
@@ -15,6 +22,17 @@
 <body>
 
 <a class="skip" href="#about">Skip to content</a>
+
+<nav class="rail" aria-label="Sections">
+  <a href="#about"><span class="dot"></span>About</a>
+  <a href="#background"><span class="dot"></span>Background</a>
+  <a href="#work"><span class="dot"></span>Work</a>
+  <a href="#products"><span class="dot"></span>Products</a>
+  <a href="#projects"><span class="dot"></span>Side projects</a>
+  <a href="#tools"><span class="dot"></span>AI tools</a>
+  <a href="#approach"><span class="dot"></span>Approach</a>
+  <a href="#contact"><span class="dot"></span>Contact</a>
+</nav>
 
 <header class="p-header">
   <div class="wrap p-bar">
@@ -31,20 +49,24 @@
 <main>
 
   <!-- Hero -->
-  <section class="hero-navy">
-    <div class="wrap hero-grid">
-      <div>
+  <section class="hero">
+    <div class="wrap hero-grid2">
+      <div class="hero-in">
         <span class="kicker">Product Manager · Brighton</span>
-        <h1>A product manager who builds with AI.</h1>
-        <p class="lede">Almost nine years in product, across EdTech, automotive and media. I prototype to find out what works before anyone commits to building it.</p>
+        <h1>A product manager who <em>builds with AI.</em></h1>
         <div class="hero-cta">
           <a class="btn teal" href="#work">View my work</a>
-          <a class="btn ghost" href="assets/joanna-kmiec-cv.pdf" style="color:#fff;border-color:rgba(255,255,255,0.35)">Download CV</a>
+          <a class="btn ghost" href="assets/joanna-kmiec-cv.pdf">Download CV</a>
         </div>
         <div class="hero-links">
           <a href="https://www.linkedin.com/in/joanna-kmiec-b08024a8">LinkedIn</a>
           <a href="https://github.com/JoannaKmiec11">GitHub</a>
         </div>
+      </div>
+      <div class="timeline hero-in">
+        <div class="tl-row"><span class="tl-year">2024–26</span><span class="tl-co">Pupil Progress</span><span class="tl-role">First Product Manager</span></div>
+        <div class="tl-row"><span class="tl-year">2021–24</span><span class="tl-co">Jollywise</span><span class="tl-role">Producer</span></div>
+        <div class="tl-row"><span class="tl-year">2017–20</span><span class="tl-co">Friday Media Group</span><span class="tl-role">Product Manager</span></div>
       </div>
     </div>
   </section>
@@ -52,50 +74,56 @@
   <!-- Proof strip -->
   <section class="proof" aria-label="Track record">
     <div class="wrap">
-      <div><span class="num"><b>100 to 400+</b></span><span class="label">schools grown as first PM at Pupil Progress</span></div>
-      <div><span class="num"><b>95%</b> retention</span><span class="label">held through that growth</span></div>
-      <div><span class="num">A month to <b>a week</b></span><span class="label">delivery, by prototyping before building</span></div>
-      <div><span class="num">1 hour to <b>30 min</b></span><span class="label">release notes, with a custom GPT I built</span></div>
+      <div class="reveal" style="--d:0s"><span class="num">100 to <b><span class="count" data-from="100" data-to="400">400</span>+</b></span><span class="label">schools grown as first PM at Pupil Progress</span></div>
+      <div class="reveal" style="--d:.08s"><span class="num"><b><span class="count" data-from="0" data-to="95">95</span>%</b> retention</span><span class="label">held through that growth</span></div>
+      <div class="reveal" style="--d:.16s"><span class="num">A month to <b>a week</b></span><span class="label">delivery, by prototyping before building</span></div>
+      <div class="reveal" style="--d:.24s"><span class="num">1 hour to <b>30 min</b></span><span class="label">release notes, with a custom GPT I built</span></div>
     </div>
   </section>
 
   <!-- About -->
   <section id="about" class="section">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head reveal">
         <span class="kicker">About</span>
         <h2>How I work</h2>
       </div>
       <div class="about-grid">
-        <div class="about">
+        <div class="about reveal">
           <p>I have spent almost nine years in product. For two of them I was the first product manager at Pupil Progress, a platform secondary schools use to track pupil progress. I owned the roadmap end to end alongside the CEO and CPO. The company grew from just over 100 schools to more than 400 while I was there, and retention held at 95%.</p>
-          <p>Before that I worked in automotive and media. I launched a mobile app adopted by nearly 1,000 car dealerships and moved 500 live customer websites onto a new CMS.</p>
+          <p>Before that I worked in automotive and media. I launched a mobile app adopted by nearly 500 car dealerships and moved 500 live customer websites onto a new CMS.</p>
           <p>I build prototypes to find out an idea is wrong before anyone commits to building it. I build my own tools with AI, and I use it day to day for research and for the mechanical parts of the job. I keep humans in the loop and I start with discovery. AI that skips that step builds the wrong thing faster.</p>
         </div>
-        <div class="about-photo">
-          <div class="ph" data-ratio="4x5"><img src="assets/photo.jpg" alt="Joanna Kmiec"></div>
+        <div class="about-photo reveal" style="--d:.1s">
+          <img src="assets/photo.jpg" alt="Joanna Kmiec">
         </div>
       </div>
     </div>
   </section>
 
   <!-- Background -->
-  <section class="section alt">
+  <section id="background" class="section alt">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head reveal">
         <span class="kicker">Background</span>
         <h2>Where I've done it</h2>
       </div>
+      <p class="worked-label reveal">Where I've worked</p>
+      <div class="worked-row reveal">
+        <img src="assets/logo-pupil-progress.png" alt="Pupil Progress">
+        <img src="assets/logo-jollywise.png" alt="Jollywise">
+        <img src="assets/logo-friday-media.svg" alt="Friday Media Group">
+      </div>
       <div class="cred-grid">
-        <div class="cred-col">
+        <div class="cred-col reveal" style="--d:0s">
           <h3>Experience</h3>
           <ul>
             <li><strong>Pupil Progress, Product Manager</strong><span>First PM, 2024 to 2026. Owned the roadmap end to end from 100 to over 400 schools.</span></li>
-            <li><strong>Jollywise, Producer</strong><span>Led discovery for Climate Champions, a Cartoon Network app in 14 languages.</span></li>
-            <li><strong>Friday Media Group, Product Manager</strong><span>Launched an app adopted by nearly 1,000 dealerships; moved 500 sites onto a new CMS.</span></li>
+            <li><strong>Jollywise, Producer</strong><span>Scoped, managed, tested and user tested Climate Champions website and app for Cartoon Network on 14 languages.</span></li>
+            <li><strong>Friday Media Group, Product Manager</strong><span>Launched an app adopted by nearly 500 dealerships; moved 500 sites onto a new CMS.</span></li>
           </ul>
         </div>
-        <div class="cred-col">
+        <div class="cred-col reveal" style="--d:.08s">
           <h3>Training</h3>
           <ul>
             <li><strong>AI Fast-Track Programme, LMP Education</strong><span>Eight weeks, 2026. AI workflows, prompt engineering, responsible AI.</span></li>
@@ -103,7 +131,7 @@
             <li><strong>APIs and Web Services, REST APIs</strong><span>LinkedIn Learning.</span></li>
           </ul>
         </div>
-        <div class="cred-col">
+        <div class="cred-col reveal" style="--d:.16s">
           <h3>Community</h3>
           <ul>
             <li><strong>ProductTank Brighton organiser</strong><span>Running events for the Brighton product community.</span></li>
@@ -117,13 +145,13 @@
   <!-- Selected work -->
   <section id="work" class="section">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head reveal">
         <span class="kicker">Selected work</span>
         <h2>Three decisions from Pupil Progress</h2>
       </div>
       <div class="work-grid">
 
-        <a class="work-card" href="case-studies/learning-characteristics.html">
+        <a class="work-card reveal" style="--d:0s" href="case-studies/learning-characteristics.html">
           <div class="ph" data-ratio="16x9"><img src="assets/learning-characteristics.gif" alt="Pupil Progress Live Tracking view with Learning Characteristics columns"></div>
           <div class="work-body">
             <span class="work-tag">Product decision</span>
@@ -133,7 +161,7 @@
           </div>
         </a>
 
-        <a class="work-card" href="case-studies/platform-performance.html">
+        <a class="work-card reveal" style="--d:.1s" href="case-studies/platform-performance.html">
           <div class="ph" data-ratio="16x9"><img src="assets/platform-performance-evidence.svg" alt="Intercom, Productboard and Hotjar evidence grouped into themes, with support contacts falling from 3 to 5 a day to 2 to 3 a week"></div>
           <div class="work-body">
             <span class="work-tag">Stakeholder influence</span>
@@ -143,7 +171,7 @@
           </div>
         </a>
 
-        <a class="work-card" href="case-studies/ai-release-notes.html">
+        <a class="work-card reveal" style="--d:.2s" href="case-studies/ai-release-notes.html">
           <div class="ph" data-ratio="16x9"><img src="assets/ai-release-notes-flow.svg" alt="Jira tickets into a constrained custom GPT, out as a grouped internal release notes email"></div>
           <div class="work-body">
             <span class="work-tag">AI in practice</span>
@@ -157,15 +185,74 @@
     </div>
   </section>
 
-  <!-- Beyond the day job -->
-  <section id="beyond" class="section alt">
+  <!-- Products I've shipped -->
+  <section id="products" class="section alt">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head reveal">
+        <span class="kicker">Across my career</span>
+        <h2>Products I've shipped</h2>
+        <p>Consumer and B2B products I helped bring to market before Pupil Progress.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product reveal" style="--d:0s">
+          <span class="work-tag">Cartoon Network · Producer</span>
+          <h3>Climate Champions</h3>
+          <p>A gamified climate platform for Cartoon Network EMEA, on iOS, Android and web across 14 languages. I led discovery, shaped 250 challenges across 10 categories, and ran in-person user testing with children before launch.</p>
+          <p class="product-outcome">Over 4.5 million challenges accepted, and a 2022 BIMA Award in the Environment category.</p>
+          <a href="https://cartoonnetworkclimatechampions.com/en-gb/" target="_blank" rel="noopener">Visit the site &rarr;</a>
+        </article>
+        <article class="product reveal" style="--d:.1s">
+          <span class="work-tag">Friday Media Group · Product Manager</span>
+          <h3>Autopromotor App</h3>
+          <p>An app that let car dealers photograph a number plate and auto-generate the full vehicle advert using image recognition. I set the strategy and spec, defined what "good enough" scan accuracy meant, and ran monthly workshops with the business through to launch.</p>
+          <a href="https://spidersnet.co.uk/services/dealer-management-system/" target="_blank" rel="noopener">Visit Spidersnet &rarr;</a>
+        </article>
+        <article class="product reveal" style="--d:.2s">
+          <span class="work-tag">Jollywise · Producer</span>
+          <h3>Interactive experiences for BBC, Nickelodeon &amp; Warner Bros</h3>
+          <p>HTML5 games, websites and content tools for kids' brands. I managed scope, prioritisation and delivery across simultaneous client projects and coordinated QA on the studio's CMS.</p>
+          <a href="https://jollywise.co.uk/" target="_blank" rel="noopener">Visit Jollywise &rarr;</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Beyond the day job -->
+  <section id="projects" class="section">
+    <div class="wheel" aria-hidden="true">
+      <svg viewBox="0 0 200 200" fill="none" stroke="currentColor">
+        <circle cx="100" cy="100" r="97" stroke-width="1.6"/>
+        <circle cx="100" cy="100" r="89" stroke-width="1"/>
+        <g stroke-width="0.7">
+          <line x1="100" y1="100" x2="100" y2="12" transform="rotate(0 100 100)"/>
+          <line x1="100" y1="100" x2="100" y2="12" transform="rotate(20 100 100)"/>
+          <line x1="100" y1="100" x2="100" y2="12" transform="rotate(40 100 100)"/>
+          <line x1="100" y1="100" x2="100" y2="12" transform="rotate(60 100 100)"/>
+          <line x1="100" y1="100" x2="100" y2="12" transform="rotate(80 100 100)"/>
+          <line x1="100" y1="100" x2="100" y2="12" transform="rotate(100 100 100)"/>
+          <line x1="100" y1="100" x2="100" y2="12" transform="rotate(120 100 100)"/>
+          <line x1="100" y1="100" x2="100" y2="12" transform="rotate(140 100 100)"/>
+          <line x1="100" y1="100" x2="100" y2="12" transform="rotate(160 100 100)"/>
+          <line x1="100" y1="100" x2="100" y2="12" transform="rotate(180 100 100)"/>
+          <line x1="100" y1="100" x2="100" y2="12" transform="rotate(200 100 100)"/>
+          <line x1="100" y1="100" x2="100" y2="12" transform="rotate(220 100 100)"/>
+          <line x1="100" y1="100" x2="100" y2="12" transform="rotate(240 100 100)"/>
+          <line x1="100" y1="100" x2="100" y2="12" transform="rotate(260 100 100)"/>
+          <line x1="100" y1="100" x2="100" y2="12" transform="rotate(280 100 100)"/>
+          <line x1="100" y1="100" x2="100" y2="12" transform="rotate(300 100 100)"/>
+          <line x1="100" y1="100" x2="100" y2="12" transform="rotate(320 100 100)"/>
+          <line x1="100" y1="100" x2="100" y2="12" transform="rotate(340 100 100)"/>
+        </g>
+        <circle cx="100" cy="100" r="9" fill="currentColor" stroke="none"/>
+      </svg>
+    </div>
+    <div class="wrap">
+      <div class="section-head reveal">
         <span class="kicker">Beyond the day job</span>
         <h2>Projects of my own</h2>
         <p>Side projects where I own everything, from the first idea to the build.</p>
       </div>
-      <article class="passion-card">
+      <article class="passion-card reveal">
         <div class="passion-media">
           <img src="assets/roadside-collective-logo.png" alt="Roadside Collective logo">
         </div>
@@ -182,7 +269,7 @@
         </div>
       </article>
 
-      <article class="passion-card">
+      <article class="passion-card reveal">
         <div class="passion-media phones">
           <img src="assets/planner-home.png" alt="Cycling Planner home screen with the training plan for the week">
           <img src="assets/planner-strava.png" alt="Cycling Planner Strava screen listing recent rides ready to import">
@@ -194,29 +281,32 @@
           <p>The Strava secret stays on the Flask backend and never reaches the browser, and a ride that is already imported never lands twice. Small decisions, and the ones that decide whether an integration is safe to ship.</p>
           <p>It also works out nutrition and carb intake for each session, with a toggle for whether I am training again the next day. I tested that on two real 100km events and it held up.</p>
           <p class="passion-stack">Flask · React PWA · Strava OAuth</p>
+          <div class="passion-links">
+            <a class="btn ghost" href="case-studies/cycling-planner.html">Read the case study &rarr;</a>
+          </div>
         </div>
       </article>
     </div>
   </section>
 
   <!-- AI tools -->
-  <section id="tools" class="section">
+  <section id="tools" class="section alt">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head reveal">
         <span class="kicker">AI tools I've built</span>
         <h2>Tools I've built with AI</h2>
         <p>Working tools I built myself to speed up real work. AI accelerated the building. The product thinking is mine.</p>
       </div>
 
-      <h3 class="tool-group-label">Open-source toolkits</h3>
-      <a class="tool-feature" href="https://github.com/JoannaKmiec11/pm-prompt-library">
+      <h3 class="tool-group-label reveal">Open-source toolkits</h3>
+      <a class="tool-feature reveal" href="https://github.com/JoannaKmiec11/pm-prompt-library">
         <h3>The PM Prompt Library</h3>
         <p>A public, open library of 49 product management prompts I use day to day, from naming a problem to writing release notes. Each one is written in the CRISPE structure and grouped by the job it does, so it is built to be copied and run, not just read.</p>
         <span class="tool-feature-cta">View the library on GitHub &rarr;</span>
       </a>
       <div class="tools-grid single">
 
-        <article class="card tool">
+        <article class="card tool reveal">
           <div class="tool-head">
             <span class="circle" aria-hidden="true">PM</span>
             <h3>Company research plugin</h3>
@@ -227,10 +317,10 @@
 
       </div>
 
-      <h3 class="tool-group-label">Automations</h3>
+      <h3 class="tool-group-label reveal">Automations</h3>
       <div class="ai-grid two">
 
-        <article class="ai-card">
+        <article class="ai-card reveal" style="--d:0s">
           <div class="ai-shots">
             <div class="ph" data-ratio="16x10"><img src="assets/ai-n8n-canvas.png" alt="An n8n workflow canvas with eighteen connected nodes"></div>
             <div class="ph" data-ratio="16x10"><img src="assets/ai-n8n-digest.png" alt="The ranked market research digest email the workflow sends"></div>
@@ -243,7 +333,7 @@
           </div>
         </article>
 
-        <article class="ai-card">
+        <article class="ai-card reveal" style="--d:.1s">
           <div class="ph" data-ratio="16x10"><img src="assets/ai-cyclebrief.png" alt="CycleBrief, a newsletter app published on Base44"></div>
           <div class="ai-body">
             <span class="work-tag">Built by prompt</span>
@@ -254,10 +344,10 @@
 
       </div>
 
-      <h3 class="tool-group-label">Apps &amp; prototypes</h3>
+      <h3 class="tool-group-label reveal">Apps &amp; prototypes</h3>
       <div class="tools-grid">
 
-        <article class="card tool">
+        <article class="card tool reveal" style="--d:0s">
           <div class="tool-head">
             <img class="tool-logo" src="shared/assets/logos/logo-claude.png" alt="Claude">
             <h3>NASA APOD prototype</h3>
@@ -266,7 +356,7 @@
           <a href="https://github.com/JoannaKmiec11/NASA">View on GitHub &rarr;</a>
         </article>
 
-        <article class="card tool">
+        <article class="card tool reveal" style="--d:.08s">
           <img class="tool-shot" src="assets/communication-style-quiz.png" alt="The Communication Style quiz landing page, titled What's your communication style?">
           <div class="tool-head">
             <span class="circle" aria-hidden="true">CS</span>
@@ -276,7 +366,7 @@
           <a href="https://github.com/JoannaKmiec11/stylequiz">View on GitHub &rarr;</a>
         </article>
 
-        <article class="card tool">
+        <article class="card tool reveal" style="--d:.16s">
           <img class="tool-shot" src="assets/task-manager.png" alt="The task manager showing the week's tasks with Google Calendar sync">
           <div class="tool-head">
             <span class="circle" aria-hidden="true">TM</span>
@@ -290,25 +380,40 @@
     </div>
   </section>
 
-  <!-- How I work across tools (tool-agnostic journeys) -->
-  <section id="how-i-work" class="section alt">
+  <!-- Tools I work with -->
+  <section class="logos-band" aria-label="Tools I work with">
     <div class="wrap">
-      <div class="section-head">
+      <p class="logos-label reveal">Tools I work with</p>
+      <div class="logos-row reveal">
+        <span class="logo-tile"><img src="shared/assets/logos/logo-claude.png" alt="Claude"></span>
+        <span class="logo-tile"><img src="shared/assets/logos/logo-chatgpt.png" alt="ChatGPT"></span>
+        <span class="logo-tile"><img src="shared/assets/logos/logo-gemini.png" alt="Gemini"></span>
+        <span class="logo-tile"><img src="shared/assets/logos/logo-copilot.png" alt="Copilot"></span>
+        <span class="logo-tile"><img src="shared/assets/logos/logo-lovable.png" alt="Lovable"></span>
+        <span class="logo-tile"><img src="shared/assets/logos/logo-base44.png" alt="Base44"></span>
+        <span class="logo-tile"><img src="shared/assets/logos/logo-n8n.png" alt="n8n"></span>
+        <span class="logo-tile"><img src="shared/assets/logos/logo-zapier.png" alt="Zapier"></span>
+        <span class="logo-tile"><img src="shared/assets/logos/logo-canva.png" alt="Canva"></span>
+        <span class="logo-tile"><img src="shared/assets/logos/logo-trello.png" alt="Trello"></span>
+        <span class="logo-tile"><img src="shared/assets/logos/logo-strava.png" alt="Strava"></span>
+        <span class="logo-tile"><img src="shared/assets/logos/logo-sheets.png" alt="Google Sheets"></span>
+        <span class="logo-tile"><img src="shared/assets/logos/logo-outlook.png" alt="Outlook"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- How I work across tools (tool-agnostic journeys) -->
+  <section id="approach" class="section alt">
+    <div class="wrap">
+      <div class="section-head reveal">
         <span class="kicker">Tool-agnostic by default</span>
         <h2>I pick the right tool for each stage, then move between them</h2>
         <p>I am not loyal to one tool. I choose the right one for each stage of a project, then hand the work across cleanly. Here is the path I actually took on two of them.</p>
       </div>
 
-      <!--
-        TO ADD A JOURNEY: copy one <article class="journey"> block below.
-        Each stage is a <li class="journey-step"> (logo + stage label + tool name),
-        with a <li class="journey-arrow">&rarr;</li> between stages.
-        Logo tools: <span class="journey-logo"><img src="shared/assets/logos/logo-NAME.png" alt="Tool"></span>
-        Tools with no logo yet: <span class="journey-logo is-text">Name</span>
-      -->
       <div class="journeys">
 
-        <article class="journey">
+        <article class="journey reveal">
           <h3 class="journey-title">Roadside Collective</h3>
           <ol class="journey-flow">
             <li class="journey-step">
@@ -344,7 +449,7 @@
           <p class="journey-note">Researched in ChatGPT, built the brand and pages with Claude, moved the project to Lovable for the live site, and added a Base44 app to check people in at the door.</p>
         </article>
 
-        <article class="journey">
+        <article class="journey reveal">
           <h3 class="journey-title">Weekly market research monitor</h3>
           <ol class="journey-flow">
             <li class="journey-step">
@@ -381,10 +486,9 @@
   <!-- Contact -->
   <section id="contact" class="contact-band">
     <div class="wrap narrow">
-      <h2>Let's talk.</h2>
-      <p>I am based in Brighton and work remotely across the UK. I reply to every message, usually within a day.</p>
-      <a class="btn teal" id="email-cta" href="#">Email me</a>
-      <p class="contact-list">
+      <h2 class="reveal">Contact me</h2>
+      <div class="reveal"><a class="btn teal" id="email-cta" href="#">Email me</a></div>
+      <p class="contact-list reveal">
         <a href="https://www.linkedin.com/in/joanna-kmiec-b08024a8">LinkedIn</a>
         <a href="https://github.com/JoannaKmiec11">GitHub</a>
       </p>
@@ -401,14 +505,69 @@
 </footer>
 
 <script>
-  // Email assembled at runtime so the address is not a harvestable string in the source.
   (function () {
-    var user = ["joanna", ".", "k11"].join("");
-    var domain = ["outlook", ".", "com"].join("");
-    var a = document.getElementById("email-cta");
-    if (a) {
-      a.setAttribute("href", "mailto:" + user + "@" + domain + "?subject=" + encodeURIComponent("Hello Joanna"));
+    var root = document.documentElement;
+    root.classList.add('js');
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // Email assembled at runtime so the address is not a harvestable string.
+    (function () {
+      var user = ["joanna", ".", "k11"].join("");
+      var domain = ["outlook", ".", "com"].join("");
+      var a = document.getElementById("email-cta");
+      if (a) { a.setAttribute("href", "mailto:" + user + "@" + domain + "?subject=" + encodeURIComponent("Hello Joanna")); }
+    })();
+
+    // Left-rail scrollspy
+    (function () {
+      var links = [].slice.call(document.querySelectorAll('.rail a'));
+      if (!links.length || !('IntersectionObserver' in window)) return;
+      function setActive(id) {
+        links.forEach(function (a) {
+          var on = a.getAttribute('href') === '#' + id;
+          a.classList.toggle('active', on);
+          if (on) { a.setAttribute('aria-current', 'true'); } else { a.removeAttribute('aria-current'); }
+        });
+      }
+      var spy = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) setActive(e.target.id); });
+      }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+      links.forEach(function (a) { var s = document.getElementById(a.getAttribute('href').slice(1)); if (s) spy.observe(s); });
+    })();
+
+    // Count-up for the two numeric proof stats
+    function countUp(el) {
+      var from = +el.getAttribute('data-from'), to = +el.getAttribute('data-to');
+      if (reduce) { el.textContent = to; return; }
+      var dur = 1000, start = null;
+      function ease(t) { return 1 - Math.pow(1 - t, 3); }
+      function tick(ts) {
+        if (start === null) start = ts;
+        var p = Math.min((ts - start) / dur, 1);
+        el.textContent = Math.round(from + (to - from) * ease(p));
+        if (p < 1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
     }
+
+    // Scroll reveals
+    var reveals = [].slice.call(document.querySelectorAll('.reveal'));
+    if (reduce || !('IntersectionObserver' in window)) {
+      reveals.forEach(function (el) { el.classList.add('in'); });
+      document.querySelectorAll('.count').forEach(function (el) { el.textContent = el.getAttribute('data-to'); });
+      return;
+    }
+    document.querySelectorAll('.count').forEach(function (el) { el.textContent = el.getAttribute('data-from'); });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          e.target.classList.add('in');
+          if (e.target.querySelectorAll) e.target.querySelectorAll('.count').forEach(countUp);
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: .18, rootMargin: '0px 0px -8% 0px' });
+    reveals.forEach(function (el) { io.observe(el); });
   })();
 </script>
 

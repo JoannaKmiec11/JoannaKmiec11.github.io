@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cycling Planner — Joanna Kmiec</title>
+<meta name="description" content="How I built a Strava-connected training planner, and how I'm rebuilding it with a team of AI agents around nutrition for women.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/tokens.css">
+<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="../portfolio.css">
+</head>
+<body>
+
+<a class="skip" href="#start">Skip to content</a>
+
+<header class="cs-hero">
+  <div class="cs-wrap">
+    <a class="cs-back" href="../index.html">&larr; All work</a>
+    <span class="kicker">Case study · Technical fluency</span>
+    <h1>Running a team of AI agents to build a real product</h1>
+    <div class="cs-meta">
+      <span>Role: <b>Solo. Product owner and orchestrator.</b></span>
+      <span>Skills: <b>API integration, OAuth security, agent orchestration, product focus</b></span>
+    </div>
+  </div>
+</header>
+
+<main id="start">
+
+  <figure class="cs-figure">
+    <div class="ph" data-ratio="16x9"><img src="../assets/planner-strava.png" alt="The Cycling Planner Strava screen, listing recent rides ready to import onto the training calendar"></div>
+    <figcaption>The planner pulls my Strava rides onto a training calendar and works out the nutrition for each session.</figcaption>
+  </figure>
+
+  <div class="cs-wrap">
+
+    <section class="cs-section">
+      <h2><span class="n">01</span>Why I built it</h2>
+      <p>I was training for a 200 km ride last summer, and I wasn't fuelling it properly. It was holding me back. There are tools that would have helped, but I wanted to build my own, and I wanted to work with real APIs. So I built a training planner that pulls my Strava rides onto a calendar and works out the nutrition for each session.</p>
+    </section>
+
+    <section class="cs-section">
+      <h2><span class="n">02</span>The first build</h2>
+      <p>The real work was the Strava integration. OAuth is easy to get working and easy to get wrong. I kept the Strava secret on the Flask backend so it never reached the browser. I made the app refresh its own access token, so the connection did not break without warning. And I made sure a ride that was already imported never landed twice. I treated it like real product work, with scoping, sprints, retros and QA.</p>
+    </section>
+
+    <section class="cs-section">
+      <h2><span class="n">03</span>The rebuild</h2>
+      <p>Now I am rebuilding it. This time I am orchestrating a team of AI agents, a dev agent, a QA agent and a deploy agent, and I run them the way a PM runs a team. The goal is a user-facing app that other people can test, not just a tool for me.</p>
+    </section>
+
+    <section class="cs-section">
+      <h2><span class="n">04</span>The focus</h2>
+      <p>The value is nutrition for women. Most training nutrition advice is built around men, and the difference matters. So I am narrowing the product around women's nutritional needs and building it so other women can test it on their own training.</p>
+    </section>
+
+    <div class="takeaway">
+      <h3>What this shows</h3>
+      <p>A personal problem became a product with a real user and a real focus. The PM work was not the code. It was deciding who the tool is for and what it is actually worth, and that answer is nutrition for women.</p>
+    </div>
+
+    <section class="cs-section">
+      <h2><span class="n">05</span>What I'd do differently</h2>
+      <p>The first version was built around me and my own rides. That made it personal, but hard to hand to anyone else. The rebuild starts from a user who is not me, and from one clear value.</p>
+      <p><strong>Transferable skill:</strong> technical fluency, and knowing who a product is for.</p>
+    </section>
+
+  </div>
+
+</main>
+
+<nav class="cs-nav" aria-label="More work">
+  <div class="wrap">
+    <a href="learning-characteristics.html">&larr; Learning Characteristics</a>
+    <a href="../index.html">All work &rarr;</a>
+  </div>
+</nav>
+
+</body>
+</html>
