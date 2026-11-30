@@ -75,6 +75,14 @@
 
 /* ---------- AI tools ---------- */
 .tools-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.tools-grid.single { grid-template-columns: 1fr; }
+.tool-group-label {
+  font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--teal-600);
+  margin: 44px 0 18px;
+}
+/* AI tools section title is a small kicker-styled h2 (semantic section heading) */
+.section-head h2.kicker { font-size: 0.78rem; margin: 0 0 14px; }
 .tool { padding: 22px; display: flex; flex-direction: column; gap: 10px; }
 .tool-head { display: flex; align-items: center; gap: 12px; }
 .tool-logo { width: 34px; height: 34px; object-fit: contain; border-radius: 7px; background: #fff; padding: 3px; border: 1px solid var(--rule); }
