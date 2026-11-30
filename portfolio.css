@@ -76,7 +76,7 @@
 /* ---------- AI tools ---------- */
 .tools-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
 .tools-grid.single { grid-template-columns: 1fr; }
-.tools-grid + .tools-grid { margin-top: 20px; }
+.tools-grid + .tools-grid { margin-top: 32px; }
 .tool-group-label {
   font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em;
   text-transform: uppercase; color: var(--teal-600);
