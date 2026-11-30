@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <filter id="card" x="-6%" y="-10%" width="112%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="7" flood-color="#14213D" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2EC4B6"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="675" fill="#F7F9FB"/>
+
+  <!-- header -->
+  <text x="60" y="52" fill="#2EC4B6" font-size="17" font-weight="700" letter-spacing="2">PROCESS &amp; QUALITY</text>
+  <text x="60" y="86" fill="#14213D" font-size="30" font-weight="700">Why manual QA stopped scaling</text>
+
+  <!-- highest-risk journeys -->
+  <text x="60" y="140" fill="#5A6478" font-size="13" font-weight="700" letter-spacing="1.5">HIGHEST-RISK JOURNEYS</text>
+  <g font-size="15" font-weight="600">
+    <rect x="60" y="156" width="250" height="40" rx="20" fill="#D5F3F0"/>
+    <text x="185" y="182" fill="#14213D" text-anchor="middle">Assessment creation</text>
+    <rect x="326" y="156" width="250" height="40" rx="20" fill="#D5F3F0"/>
+    <text x="451" y="182" fill="#14213D" text-anchor="middle">Data entry, 8+ views</text>
+    <rect x="592" y="156" width="160" height="40" rx="20" fill="#D5F3F0"/>
+    <text x="672" y="182" fill="#14213D" text-anchor="middle">Filtering</text>
+  </g>
+
+  <!-- four-phase plan -->
+  <text x="60" y="262" fill="#5A6478" font-size="13" font-weight="700" letter-spacing="1.5">THE PROPOSED PLAN</text>
+
+  <path d="M300 365 L340 365" fill="none" stroke="#2EC4B6" stroke-width="3" marker-end="url(#arrowTeal)"/>
+  <path d="M580 365 L620 365" fill="none" stroke="#2EC4B6" stroke-width="3" marker-end="url(#arrowTeal)"/>
+  <path d="M860 365 L900 365" fill="none" stroke="#2EC4B6" stroke-width="3" marker-end="url(#arrowTeal)"/>
+
+  <g filter="url(#card)"><rect x="60" y="290" width="240" height="150" rx="14" fill="#FFFFFF" stroke="#E1E7EF"/></g>
+  <circle cx="94" cy="334" r="18" fill="#2EC4B6"/><text x="94" y="340" fill="#14213D" font-size="16" font-weight="800" text-anchor="middle">1</text>
+  <text x="80" y="392" fill="#14213D" font-size="18" font-weight="700">Define journeys</text>
+  <text x="80" y="418" fill="#5A6478" font-size="14">Map the riskiest flows</text>
+
+  <g filter="url(#card)"><rect x="340" y="290" width="240" height="150" rx="14" fill="#FFFFFF" stroke="#E1E7EF"/></g>
+  <circle cx="374" cy="334" r="18" fill="#2EC4B6"/><text x="374" y="340" fill="#14213D" font-size="16" font-weight="800" text-anchor="middle">2</text>
+  <text x="360" y="392" fill="#14213D" font-size="18" font-weight="700">Start small</text>
+  <text x="360" y="418" fill="#5A6478" font-size="14">Automate those first</text>
+
+  <g filter="url(#card)"><rect x="620" y="290" width="240" height="150" rx="14" fill="#FFFFFF" stroke="#E1E7EF"/></g>
+  <circle cx="654" cy="334" r="18" fill="#2EC4B6"/><text x="654" y="340" fill="#14213D" font-size="16" font-weight="800" text-anchor="middle">3</text>
+  <text x="640" y="392" fill="#14213D" font-size="18" font-weight="700">In the pipeline</text>
+  <text x="640" y="418" fill="#5A6478" font-size="14">Run on every change</text>
+
+  <g filter="url(#card)"><rect x="900" y="290" width="240" height="150" rx="14" fill="#FFFFFF" stroke="#E1E7EF"/></g>
+  <circle cx="934" cy="334" r="18" fill="#2EC4B6"/><text x="934" y="340" fill="#14213D" font-size="16" font-weight="800" text-anchor="middle">4</text>
+  <text x="920" y="392" fill="#14213D" font-size="18" font-weight="700">Scale</text>
+  <text x="920" y="418" fill="#5A6478" font-size="14">Widen coverage over time</text>
+
+  <!-- framing band -->
+  <rect x="60" y="528" width="1080" height="96" rx="16" fill="#2EC4B6"/>
+  <text x="600" y="568" fill="#14213D" font-size="25" font-weight="800" text-anchor="middle">Too complex for manual testing to scale</text>
+  <text x="600" y="598" fill="#14213D" font-size="15" font-weight="600" text-anchor="middle">I made the case to leadership, with a four-phase plan and a way to categorise QA failures.</text>
+</svg>
