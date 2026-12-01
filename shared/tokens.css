@@ -5,7 +5,11 @@
   /* Brand palette */
   --navy: #14213d;
   --navy-700: #1d2e52;
+  --navy-grad-a: #0f1a30;   /* banner's darkest navy — hero/cs-hero/contact gradient start */
+  --navy-grad-b: #1b2f50;   /* banner's lighter top-right — gradient end */
+  --navy-lift: #223a63;     /* radial highlight on navy bands */
   --teal: #2ec4b6;
+  --teal-bright: #46d8c9;   /* teal for small text/links on navy (contrast on near-black navy) */
   --teal-600: #0b6f62;
   --teal-tint: #d5f3f0;
   --bg: #f7f9fb;

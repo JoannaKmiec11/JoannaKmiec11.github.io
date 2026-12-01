@@ -49,11 +49,27 @@
 <main>
 
   <!-- Hero -->
-  <section class="hero">
+  <section class="hero hero--brand">
+    <svg class="hero-constellation" viewBox="0 0 245 115" aria-hidden="true">
+      <g fill="none" stroke="#2ec4b6" stroke-width="1.4" opacity="0.85">
+        <path d="M30 70 L110 20 L170 55 L215 30"/>
+        <path d="M110 20 L95 95"/>
+        <path d="M30 70 L95 95"/>
+        <path d="M170 55 L95 95"/>
+      </g>
+      <g fill="#2ec4b6">
+        <circle cx="30" cy="70" r="4.5"/>
+        <circle cx="110" cy="20" r="6"/>
+        <circle cx="170" cy="55" r="4"/>
+        <circle cx="215" cy="30" r="7"/>
+        <circle cx="95" cy="95" r="5"/>
+      </g>
+    </svg>
     <div class="wrap hero-grid2">
       <div class="hero-in">
-        <span class="kicker">Product Manager · Brighton</span>
+        <p class="brand-label">Product Manager <span>|</span> SaaS, B2B, B2C</p>
         <h1>Hi! I'm a product manager who's <em>building with AI.</em></h1>
+        <p class="brand-sub">ProductTank co-organiser · Brighton, UK</p>
         <div class="hero-cta">
           <a class="btn teal" href="#work">View my work</a>
           <a class="btn ghost" href="assets/joanna-kmiec-cv.pdf">Download CV</a>
@@ -69,6 +85,9 @@
         <div class="tl-row"><span class="tl-year">2017–20</span><span class="tl-co">Friday Media Group</span><span class="tl-role">Product Manager</span></div>
       </div>
     </div>
+    <svg class="hero-wave" viewBox="0 0 1200 42" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 26 C 150 6, 300 6, 450 24 S 750 44, 900 26 S 1120 8, 1200 18" fill="none" stroke="#2ec4b6" stroke-width="2.4" stroke-dasharray="11 9" stroke-linecap="round" opacity="0.9"/>
+    </svg>
   </section>
 
   <!-- Proof strip -->
@@ -553,6 +572,24 @@
       links.forEach(function (a) { var s = document.getElementById(a.getAttribute('href').slice(1)); if (s) spy.observe(s); });
     })();
 
+    // Rail legibility: light ink while the rail sits over a navy band (hero / contact)
+    (function () {
+      var rail = document.querySelector('.rail');
+      if (!rail || !('IntersectionObserver' in window)) return;
+      var darkEls = [].slice.call(document.querySelectorAll('.hero--brand, .contact-band'));
+      if (!darkEls.length) return;
+      var over = [];
+      var obs = new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          var i = over.indexOf(e.target);
+          if (e.isIntersecting) { if (i < 0) over.push(e.target); }
+          else if (i > -1) { over.splice(i, 1); }
+        });
+        rail.classList.toggle('rail--on-dark', over.length > 0);
+      }, { rootMargin: '-48% 0px -48% 0px', threshold: 0 });
+      darkEls.forEach(function (el) { obs.observe(el); });
+    })();
+
     // Count-up for the two numeric proof stats
     function countUp(el) {
       var from = +el.getAttribute('data-from'), to = +el.getAttribute('data-to');
@@ -588,6 +625,8 @@
     reveals.forEach(function (el) { io.observe(el); });
   })();
 </script>
+
+<script src="shared/lightbox.js" defer></script>
 
 </body>
 </html>

@@ -131,3 +131,28 @@ img { max-width: 100%; display: block; }
   html { scroll-behavior: auto; }
   .btn { transition: none; }
 }
+
+/* ---------- Image lightbox (click any content image to enlarge) ---------- */
+img.zoomable { cursor: zoom-in; }
+.lightbox {
+  position: fixed; inset: 0; z-index: 100;
+  display: none; align-items: center; justify-content: center;
+  padding: clamp(16px, 4vw, 48px);
+  background: rgba(8, 12, 22, 0.92); cursor: zoom-out;
+}
+.lightbox.open { display: flex; }
+.lightbox img { max-width: 100%; max-height: 100%; width: auto; height: auto; border-radius: 10px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5); cursor: default; }
+.lightbox-close {
+  position: absolute; top: clamp(12px, 3vw, 24px); right: clamp(12px, 3vw, 24px);
+  width: 44px; height: 44px; border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.3); background: rgba(255, 255, 255, 0.08);
+  color: #fff; font-size: 1.5rem; line-height: 1; cursor: pointer;
+  display: grid; place-items: center;
+}
+.lightbox-close:hover { background: rgba(255, 255, 255, 0.18); }
+.lightbox-close:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+body.lightbox-open { overflow: hidden; }
+@media (prefers-reduced-motion: no-preference) {
+  .lightbox.open img { animation: lb-pop 0.2s cubic-bezier(.16, 1, .3, 1); }
+}
+@keyframes lb-pop { from { opacity: 0; transform: scale(0.97); } to { opacity: 1; transform: none; } }
