@@ -1,0 +1,22 @@
+{
+  "name": "joanna-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static portfolio site for Joanna Kmiec. Node deps here are dev-only QA checks — the site itself has no build step.",
+  "scripts": {
+    "serve": "http-server . -p 8080 -s -c-1",
+    "qa:html": "html-validate \"**/*.html\"",
+    "qa:links": "linkinator http://localhost:8080 --recurse --skip \"^https?://(?!localhost)\"",
+    "qa:a11y": "pa11y-ci",
+    "qa:served": "run-s qa:links qa:a11y",
+    "qa:serve-checks": "node scripts/qa-serve.mjs",
+    "qa": "run-s qa:html qa:serve-checks"
+  },
+  "devDependencies": {
+    "html-validate": "^9.5.0",
+    "http-server": "^14.1.1",
+    "linkinator": "^6.1.2",
+    "npm-run-all2": "^7.0.2",
+    "pa11y-ci": "^3.1.0"
+  }
+}

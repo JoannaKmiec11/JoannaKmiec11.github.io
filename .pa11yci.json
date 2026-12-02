@@ -1,0 +1,16 @@
+{
+  "defaults": {
+    "standard": "WCAG2AA",
+    "timeout": 30000,
+    "chromeLaunchConfig": {
+      "args": ["--no-sandbox", "--disable-dev-shm-usage"]
+    }
+  },
+  "urls": [
+    "http://localhost:8080/",
+    "http://localhost:8080/case-studies/ai-release-notes.html",
+    "http://localhost:8080/case-studies/cycling-planner.html",
+    "http://localhost:8080/case-studies/learning-characteristics.html",
+    "http://localhost:8080/case-studies/platform-performance.html"
+  ]
+}
