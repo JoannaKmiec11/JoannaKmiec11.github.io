@@ -29,11 +29,16 @@ npm run serve    # preview at http://localhost:8080
 npm run qa       # HTML validation + link check + accessibility (WCAG 2 AA)
 ```
 
-Changes are made on a branch and land via a pull request. A GitHub Action runs `npm run qa`
-on every PR to `main`, and `main` is protected so nothing deploys without passing. See
-`CLAUDE.md` for the full workflow and the agent "team".
+Changes are made on a branch, reviewed locally (`npm run serve`), and land via a pull request.
+A GitHub Action runs `npm run qa` on every PR to `main`, and `main` is protected so nothing
+merges without passing. See `CLAUDE.md` for the full workflow, the agent "team", and
+`docs/brief.md` for the project brief. Internal notes live in `backlog.html` (not published).
 
 ## Deployment
 
-Hosted on GitHub Pages from the `main` branch root. Pushing a merged PR to `main` publishes
-the site automatically.
+Hosted on GitHub Pages via a GitHub Actions workflow (`.github/workflows/deploy.yml`). On merge
+to `main` it publishes an allowlist of the public site files only — internal files (`docs/`,
+`backlog.html`, `CLAUDE.md`, tooling) are kept off the live site. The publish waits for manual
+approval in the `github-pages` environment before going live.
+
+> Pages source must be set to **GitHub Actions** (Settings → Pages → Source).

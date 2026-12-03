@@ -1,0 +1,56 @@
+name: Deploy to GitHub Pages
+
+# Publishes ONLY the public site (an explicit allowlist) so internal files —
+# docs/brief.md, backlog.html, CLAUDE.md, .claude/, scripts/, QA configs — never
+# go live. The deploy job runs in the `github-pages` environment; add a required
+# reviewer to that environment so publishing waits for manual approval.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Allow one concurrent deploy; don't cancel an in-progress one.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: build-site
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Assemble public site (allowlist only)
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          # Ship only these — everything else stays out of the published site.
+          cp -R index.html portfolio.css .nojekyll dist/
+          cp -R case-studies shared assets company-logos dist/
+          echo "Published files:"
+          find dist -type f | sort
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    name: deploy
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
